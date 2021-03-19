@@ -500,5 +500,5 @@ var _Sentry_serviceDesc = grpc.ServiceDesc{
 			ServerStreams: true,
 		},
 	},
-	Metadata: "sentry.proto",
+	Metadata: "p2psentry/sentry.proto",
 }
