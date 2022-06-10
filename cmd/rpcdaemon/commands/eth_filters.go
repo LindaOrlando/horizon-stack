@@ -4,13 +4,13 @@ import (
 	"context"
 	"fmt"
 
-	filters2 "github.com/ledgerwatch/erigon/cmd/rpcdaemon/rpcservices"
 	"github.com/ledgerwatch/erigon/common"
 	"github.com/ledgerwatch/erigon/common/debug"
 	"github.com/ledgerwatch/erigon/common/hexutil"
 	"github.com/ledgerwatch/erigon/core/types"
 	"github.com/ledgerwatch/erigon/eth/filters"
 	"github.com/ledgerwatch/erigon/rpc"
+	"github.com/ledgerwatch/erigon/turbo/rpchelper"
 	"github.com/ledgerwatch/log/v3"
 )
 
@@ -90,11 +90,11 @@ func (api *APIImpl) UninstallFilter(_ context.Context, index string) (bool, erro
 		if len(index) >= 2 && index[0] == '0' && (index[1] == 'x' || index[1] == 'X') {
 			index = index[2:]
 		}
-		isDeleted := api.filters.UnsubscribePendingBlock(filters2.PendingBlockSubID(index)) ||
-			api.filters.UnsubscribePendingTxs(filters2.PendingTxsSubID(index))
+		isDeleted := api.filters.UnsubscribePendingBlock(rpchelper.PendingBlockSubID(index)) ||
+			api.filters.UnsubscribePendingTxs(rpchelper.PendingTxsSubID(index))
 		id, err := hexutil.DecodeUint64(index)
 		if err == nil {
-			return isDeleted || api.filters.UnsubscribeLogs(filters2.LogsSubID(id)), nil
+			return isDeleted || api.filters.UnsubscribeLogs(rpchelper.LogsSubID(id)), nil
 		}
 	}
 
@@ -112,13 +112,13 @@ func (api *APIImpl) GetFilterChanges(_ context.Context, index string) ([]interfa
 		if len(index) >= 2 && index[0] == '0' && (index[1] == 'x' || index[1] == 'X') {
 			index = index[2:]
 		}
-		if blocks, ok := api.filters.ReadPendingBlocks(filters2.PendingBlockSubID(index)); ok {
+		if blocks, ok := api.filters.ReadPendingBlocks(rpchelper.PendingBlockSubID(index)); ok {
 			for _, v := range blocks {
 				stub = append(stub, v.Hash())
 			}
 			return stub, nil
 		}
-		if txs, ok := api.filters.ReadPendingTxs(filters2.PendingTxsSubID(index)); ok {
+		if txs, ok := api.filters.ReadPendingTxs(rpchelper.PendingTxsSubID(index)); ok {
 			for _, v := range txs {
 				for _, tx := range v {
 					stub = append(stub, tx.Hash())
@@ -130,7 +130,7 @@ func (api *APIImpl) GetFilterChanges(_ context.Context, index string) ([]interfa
 		if err != nil {
 			return stub, fmt.Errorf("eth_getFilterChanges, wrong index: %w", err)
 		}
-		if logs, ok := api.filters.ReadLogs(filters2.LogsSubID(id)); ok {
+		if logs, ok := api.filters.ReadLogs(rpchelper.LogsSubID(id)); ok {
 			for _, v := range logs {
 				stub = append(stub, v)
 			}
