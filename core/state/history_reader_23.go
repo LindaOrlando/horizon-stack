@@ -19,7 +19,7 @@ func bytesToUint64(buf []byte) (x uint64) {
 	return
 }
 
-// Implements StateReader and StateWriter
+// HistoryReader23 Implements StateReader and StateWriter
 type HistoryReader23 struct {
 	ac    *libstate.AggregatorContext
 	ri    *libstate.ReadIndices
