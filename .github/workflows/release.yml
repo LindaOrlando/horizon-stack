@@ -45,6 +45,8 @@ jobs:
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v2
 
+      - run: echo ${{ steps.prepare.outputs.tag_name }}
+
       - name: Run GoReleaser
         run: |
           make release
