@@ -1,7 +1,8 @@
 {
-    "000-fork=Shanghai-create-max_size_zeros-max_size_zeros_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-max_size_zeros]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -50,6 +51,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x4412d941ea4880b38f958e7833d1efbd20964c94af822d6b371bc149a8c7645e"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -130,9 +132,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "001-fork=Shanghai-create-max_size_ones-max_size_ones_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-max_size_ones]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -181,6 +184,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0xa4e2e2debd66d71102ba1c0a9c8cf542b1a64deaf9079de6a9d2326d29f751f2"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -261,9 +265,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "002-fork=Shanghai-create-over_limit_zeros-over_limit_zeros_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-over_limit_zeros]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -312,6 +317,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0xa786f60b6f32b872f1dd2172af492d3ec0335609cbc89534788866c4c69d2843"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -383,9 +389,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "003-fork=Shanghai-create-over_limit_ones-over_limit_ones_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-over_limit_ones]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -434,6 +441,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x56f5cfc9ea8358d020d4acaf574e3c6dcc4d62780a4a5030f652ebd579876530"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -505,9 +513,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "004-fork=Shanghai-create-empty-empty_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-empty]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -556,6 +565,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0xb9c33a5d4c6e0ae0c0560c33160facd475f54c63a57aea477c557f7f8c93813d"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -636,9 +646,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "005-fork=Shanghai-create-single_byte-single_byte_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-single_byte]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -687,6 +698,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x342d803b6e2d42f5528b17c38ab358fc00c0f748237cfd56cf1024c7014ad37d"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -767,9 +779,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "006-fork=Shanghai-create-32_bytes-32_bytes_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-32_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -818,6 +831,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x56ee365679e90a22abba28e61761bde09102609361d0398679574bf068b7192c"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -898,9 +912,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "007-fork=Shanghai-create-33_bytes-33_bytes_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-33_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -949,6 +964,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0xdec9d83d7c54e8327f2b0a1274138eca0c7310f918079cd068ebe3eca157c3dc"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -1029,9 +1045,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "008-fork=Shanghai-create-49120_bytes-49120_bytes_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-49120_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -1080,6 +1097,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x28f9325234951a4f771874f72ce920c9f3078b62a9b00ce148fa04c169ccf589"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -1160,9 +1178,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "009-fork=Shanghai-create-49121_bytes-49121_bytes_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create-49121_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -1211,6 +1230,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0xcf1be7ec67e3ca395297e5ba8c9df46d022c18c47e34bf81b2b9a1e39279a946"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -1291,9 +1311,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "010-fork=Shanghai-create2-max_size_zeros-max_size_zeros_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-max_size_zeros]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -1342,6 +1363,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x254fc8d8caa6a262ebc8f1b533c422ed2ee5ec1f1622f66c93f35f8703ee748f"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -1422,9 +1444,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "011-fork=Shanghai-create2-max_size_ones-max_size_ones_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-max_size_ones]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -1473,6 +1496,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0xe0fc820e6aebbceaac508b8415946625e147d8bc738344bc1e51c7c63fe41d60"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -1553,9 +1577,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "012-fork=Shanghai-create2-over_limit_zeros-over_limit_zeros_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-over_limit_zeros]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -1604,6 +1629,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x9b9b455ccc341570722a5586b62a9bf7c60f71fe4d0e45088b83c9353d684a9f"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -1675,9 +1701,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "013-fork=Shanghai-create2-over_limit_ones-over_limit_ones_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-over_limit_ones]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -1726,6 +1753,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x08606faa33c2536d39f6aa154a75a34b37daf568335bd6e962b4be9512721115"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -1797,9 +1825,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "014-fork=Shanghai-create2-empty-empty_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-empty]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -1848,6 +1877,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0xac3560b08375917060039e22bc64eaf4abffa35306577463d446b65c21e3c1d3"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -1928,9 +1958,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "015-fork=Shanghai-create2-single_byte-single_byte_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-single_byte]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -1979,6 +2010,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x1d44c2fcb23cd6b6d1d6bf005b741e24d71ded240e1c2d4a7463cb910d2526b5"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -2059,9 +2091,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "016-fork=Shanghai-create2-32_bytes-32_bytes_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-32_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -2110,6 +2143,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0xf0264ada25b2abf7c957acc68554e8385e90895eb8f10b04fd02583f48f05436"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -2190,9 +2224,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "017-fork=Shanghai-create2-33_bytes-33_bytes_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-33_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -2241,6 +2276,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x5344d0ec2f83e5b828e4b5913620a51055a6aef2ef93d132487c97d807fb8451"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -2321,9 +2357,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "018-fork=Shanghai-create2-49120_bytes-49120_bytes_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-49120_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -2372,6 +2409,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x0096d7ba126b5504ca73c0aeaf995aeb81fe9da006d74aa7e341fae7b7f94cd1"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -2452,9 +2490,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "019-fork=Shanghai-create2-49121_bytes-49121_bytes_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Shanghai-blockchain_test-create2-49121_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -2503,6 +2542,7 @@
                     "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
                     "hash": "0x7f3c5d3ce3859ec3fdfa363f3c57ca885eb4401681ed941706e96185d755c03c"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -2583,9 +2623,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "020-fork=Cancun-create-max_size_zeros-max_size_zeros_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-max_size_zeros]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -2640,6 +2681,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0xa5657f26a6b785d006b44ca60b89c2f8da9072f132803e03355ed62b8bba80e2"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -2734,9 +2776,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "021-fork=Cancun-create-max_size_ones-max_size_ones_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-max_size_ones]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -2791,6 +2834,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0xc71514d1ae8b7809b3e7e7997eed1647d6428b07d2e6e954fc971d1b3f673c40"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -2885,9 +2929,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "022-fork=Cancun-create-over_limit_zeros-over_limit_zeros_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-over_limit_zeros]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -2942,6 +2987,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0xc5b7617e436343f2eb309568a47c3dab85a66d671c98a1499e5bcc1e12ccf824"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -3027,9 +3073,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "023-fork=Cancun-create-over_limit_ones-over_limit_ones_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-over_limit_ones]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -3084,6 +3131,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x3215bb7a841fc750d65cc58e813c04f62774b1ccfc12bfcf2617e4086a319fe9"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -3169,9 +3217,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "024-fork=Cancun-create-empty-empty_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-empty]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -3226,6 +3275,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x2c52f7687639585bbae0b83d5f82903b63f3df786e3c7910902b51f51a1be5c3"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -3320,9 +3370,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "025-fork=Cancun-create-single_byte-single_byte_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-single_byte]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -3377,6 +3428,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x3f9db1d0a8218814b3e9d439a63a98464a714e07432be846d640c1df98c3eaf7"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -3471,9 +3523,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "026-fork=Cancun-create-32_bytes-32_bytes_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-32_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -3528,6 +3581,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x36663f62d32c64cfc5d7a566724dbf6b50c19e54119b8120115be35b9c180a52"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -3622,9 +3676,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "027-fork=Cancun-create-33_bytes-33_bytes_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-33_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -3679,6 +3734,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0xb56d6a1964a2c04285736210709fbb9c49d23c1a23ce057ab4d08fbf29c1f21e"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -3773,9 +3829,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "028-fork=Cancun-create-49120_bytes-49120_bytes_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-49120_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -3830,6 +3887,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x1576fdc52fea430cd7216c180b0a115885dfc302c4eb9fae65d0ff33efe7ab61"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -3924,9 +3982,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "029-fork=Cancun-create-49121_bytes-49121_bytes_CREATE": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create-49121_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -3981,6 +4040,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x40890d2874826f01e2c8fe829916cae404190ec8259228b4df0de8146203c0fb"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -4075,9 +4135,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "030-fork=Cancun-create2-max_size_zeros-max_size_zeros_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-max_size_zeros]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -4132,6 +4193,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0xeee5a8e7d239fa7e944037a5f3f6058832c71b2ecb19d8bb5f1457f0c6b2bcf1"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -4226,9 +4288,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "031-fork=Cancun-create2-max_size_ones-max_size_ones_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-max_size_ones]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -4283,6 +4346,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x28270770437561c7f482c9ddf07eb5e2c571bdb68d7a29c792fdf2bc3d008aa4"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -4377,9 +4441,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "032-fork=Cancun-create2-over_limit_zeros-over_limit_zeros_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-over_limit_zeros]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -4434,6 +4499,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x732e5c965a965900ba8970f08af20304551bf052dbd8c0c2316cc509b5cba032"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -4519,9 +4585,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "033-fork=Cancun-create2-over_limit_ones-over_limit_ones_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-over_limit_ones]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -4576,6 +4643,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x78810b61928b384d35fa9e6b4ff3ffe40e9ec5978531cf607e32f8d1b26ad1a4"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -4661,9 +4729,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "034-fork=Cancun-create2-empty-empty_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-empty]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -4718,6 +4787,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0xb889bef8c1f5fdb10d36ddc34e4174f622a21fdfc37eaeda88afe3c510ac4d0a"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -4812,9 +4882,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "035-fork=Cancun-create2-single_byte-single_byte_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-single_byte]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -4869,6 +4940,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x223c4d889d7698dc216deedcead9356aae2049afc6b73dcbea5e58dee6258df9"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -4963,9 +5035,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "036-fork=Cancun-create2-32_bytes-32_bytes_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-32_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -5020,6 +5093,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x3892756c524d5cac841a68b858b9cadd3b00ef20474ce65b2b03729110552216"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -5114,9 +5188,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "037-fork=Cancun-create2-33_bytes-33_bytes_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-33_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -5171,6 +5246,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x3d378c0dd2781ea4fc0cdd871d293400e465d9870665ec3c5e1dedd4cd185aa0"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -5265,9 +5341,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "038-fork=Cancun-create2-49120_bytes-49120_bytes_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-49120_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -5322,6 +5399,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x10ef19c6a8a311a7249b579148dd41a5f01a13b08caf2727dd88059a8ab01ea4"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
@@ -5416,9 +5494,10 @@
         },
         "sealEngine": "NoProof"
     },
-    "039-fork=Cancun-create2-49121_bytes-49121_bytes_CREATE2": {
+    "tests/shanghai/eip3860_initcode/test_initcode.py::TestCreateInitcode::test_create_opcode_initcode[fork_Cancun-blockchain_test-create2-49121_bytes]": {
         "_info": {
-            "filling-transition-tool": "evm version 1.13.5-unstable-4d161dee-20231019",
+            "comment": "`execution-spec-tests` generated test",
+            "filling-transition-tool": "evm version 1.13.12-unstable-cd0770ea-20240124",
             "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-3860.md",
             "reference-spec-version": "5f8151e19ad1c99da4bafd514ce0e8ab89783c8f"
         },
@@ -5473,6 +5552,7 @@
                     "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
                     "hash": "0x23d5eb9bb312671c743f5b8246ae97cea3696e6cce8553b70d87befbe408ca48"
                 },
+                "blocknumber": "1",
                 "transactions": [
                     {
                         "type": "0x00",
